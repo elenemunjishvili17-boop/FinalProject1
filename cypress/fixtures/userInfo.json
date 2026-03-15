@@ -1,0 +1,21 @@
+{
+  "validUser": {
+    "firstNameandlastName": "Elene Munjishvili",
+    "email": "Elenemunjishvili17@gmail.com",
+    "personalID": "01019081012",
+    "phone": "597712848",
+    "password": "Elene123"
+  },
+  
+  "invalidUser": {
+    "email": "elenemunjishvili17gmail.com",
+    "password": "wrongpassword"
+  },
+  "newUser": {
+    "email": "andriamunjishvili1@gmail.com",
+    "password": "andria123",
+    "phone": "557677665",
+    "personalID": "01019081012",
+    "firstNameandlastName": "Andria Munjishvili"
+  }
+}
